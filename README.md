@@ -1,3 +1,8 @@
+# Project Files
+Due to GitHub file size limitations, the excel file is hosted on Google Drive.
+Click on the link to access file.
+https://drive.google.com/drive/folders/154_t85fk53CGg3c4mv1kGA1IFqmXGV8o?usp=sharing
+
 # Porter Delivery Analysis
 The porter analysis exploring delivery operations data to gain insights into business performance, order trends, and operational efficiency. It aims to support better decision-making through data-driven insights, helping identify opportunities to improve delivery performance, optimize resources, and enhance overall service quality.
 
